@@ -19,20 +19,20 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
+  name: "SADAF",        // her name, the way you'd write it in a sentence
+  nickname: "Dabbii",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
   portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
+  from: "Apka Jaanu",              // your name. "" = your name is never shown anywhere
   replyLink: "",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2027-2-10",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
@@ -40,7 +40,7 @@ window.BDAY_CONFIG = {
   clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: null,             // optional. A number like 24 puts number candles "2" and "4"
+  age: 17,             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
   candles: 5,            // how many plain candles when age is null (1 to 9)
 
@@ -52,6 +52,13 @@ window.BDAY_CONFIG = {
   // To remove a photo, delete its line.
   photos: [
     { src: "assets/images/photo1.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
     { src: "assets/images/photo2.jpg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
